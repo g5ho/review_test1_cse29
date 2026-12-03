@@ -1,0 +1,5 @@
+Move this file to the ~ directory.
+
+move_tilda.txt -> ~ 
+
+What is ~ in terms of the directory?

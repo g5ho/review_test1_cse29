@@ -1,0 +1,6 @@
+Move this file (make_dir.txt) into new_dir.
+
+make_dir.txt -> new_dir
+
+Do you think the order matters for this task?
+Can a new directory automatically be created?...
